@@ -52,13 +52,13 @@ Parser for Apple Unified Logs, in Rust.
 
 **Zero-Trust Vault.** Encrypts seed phrases, wills and files in the browser, and can split the key into shards so that any K of N open it. Beta, not independently audited.<br>[Live](https://www.zerotrustvault.in) · [Code](https://github.com/shrestha-droid/zero-trust-vault-v2)
 
-<a href="https://shrestha-droid.github.io/ring0/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ring0-dark.svg"><img src="assets/ring0-light.svg" alt="RING0" width="100%"></picture></a>
+<a href="https://branchhq.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/branchhq-dark.svg"><img src="assets/branchhq-light.svg" alt="Branch HQ" width="100%"></picture></a>
 
-**RING0.** An operating systems simulator for CPU scheduling, page replacement, deadlock and synchronization. Any scenario can be shared as a link.<br>[Live](https://shrestha-droid.github.io/ring0/) · [Code](https://github.com/shrestha-droid/ring0)
+**Branch HQ.** A desktop app for Mac and Windows where a team of AI specialists builds and changes software. Every change arrives as a pull request that records the security scan, your tests, an independent review, the model that wrote it and who approved it.<br>[Website](https://branchhq.online) · [Releases](https://github.com/shrestha-droid/branchhq/releases)
 
-<a href="https://shrestha-droid.github.io/kakeya-records/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kakeya-dark.svg"><img src="assets/kakeya-light.svg" alt="Kakeya Records" width="100%"></picture></a>
+<a href="https://orgram.online"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgram-dark.svg"><img src="assets/orgram-light.svg" alt="Orgram" width="100%"></picture></a>
 
-**Kakeya Records.** Thin-triangle Kakeya constructions with a smaller area than the published values I compared against at N = 32, 64 and 128. Found by directing an AI research agent, checked in exact rational arithmetic.<br>[Live](https://shrestha-droid.github.io/kakeya-records/) · [Code](https://github.com/shrestha-droid/kakeya-records)
+**Orgram.** Shared company knowledge for people and their AI tools. Every fact shows its owner, its source, who approved it and who may see it.<br>[Website](https://orgram.online)
 
 <a href="https://blink-102.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blink-dark.svg"><img src="assets/blink-light.svg" alt="Blink 102" width="100%"></picture></a>
 
